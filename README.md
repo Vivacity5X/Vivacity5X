@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ I'm a final-year Computer Science and Business Systems student at JSPM's Rajarshi Shahu College of Engineering, Pune, with a CGPA of 8.4.I'm passionate about architecting scalable backend systems in Java and Spring Boot, and building AI-powered services in Python. I enjoy turning a complex problem into a clean, reliable solution.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
